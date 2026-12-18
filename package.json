@@ -1,0 +1,22 @@
+{
+  "name": "sto-site-template",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing page template for a car service station with online booking and Telegram notifications",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.12.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
